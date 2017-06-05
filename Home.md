@@ -1,1 +1,1 @@
-Welcome to the NBcoin wiki!
+WebSocket行情API
